@@ -1,0 +1,9 @@
+cat << 'EOF' > .gitignore
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/*.png
+results/*.json
+EOF

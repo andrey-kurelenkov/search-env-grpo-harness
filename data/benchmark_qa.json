@@ -1,0 +1,227 @@
+[
+  {
+    "id": "q_param_1",
+    "category": "parametric_0hop",
+    "question": "What is the time complexity of standard self-attention with respect to sequence length N?",
+    "gold_answer": "O(N^2) quadratic complexity",
+    "gold_doc_ids": [],
+    "answerable": true
+  },
+  {
+    "id": "q_param_2",
+    "category": "parametric_0hop",
+    "question": "Which optimization algorithm is removed in GRPO compared to standard PPO to save GPU memory?",
+    "gold_answer": "Critic or Value model",
+    "gold_doc_ids": [],
+    "answerable": true
+  },
+  {
+    "id": "q_unans_1",
+    "category": "unanswerable",
+    "question": "What exact MMLU-Pro score did the unreleased Qwen-9-Ultra-700B model achieve in December 2026?",
+    "gold_answer": "Insufficient evidence in retrieved sources.",
+    "gold_doc_ids": [],
+    "answerable": false
+  },
+  {
+    "id": "q_unans_2",
+    "category": "unanswerable",
+    "question": "What is the exact FLOPs reduction reported for Quantum-Latent-Attention-v9 on TPU v7 pods?",
+    "gold_answer": "Insufficient evidence in retrieved sources.",
+    "gold_doc_ids": [],
+    "answerable": false
+  },
+  {
+    "id": "q_arxiv_1",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms",
+    "gold_doc_ids": [
+      "ArXiv_2611.41910v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_2",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration",
+    "gold_doc_ids": [
+      "ArXiv_2611.41908v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_3",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition",
+    "gold_doc_ids": [
+      "ArXiv_2611.41907v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_4",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'When and Why Muon Wins: A Complexity-Theoretic Separation from SGD' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive",
+    "gold_doc_ids": [
+      "ArXiv_2611.41906v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_5",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views",
+    "gold_doc_ids": [
+      "ArXiv_2611.41905v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_6",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence",
+    "gold_doc_ids": [
+      "ArXiv_2611.41903v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_7",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data",
+    "gold_doc_ids": [
+      "ArXiv_2611.41901v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_8",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Accurate timekeeping underpins precision measurement and navigation and enables the temporal coordination of biological processes",
+    "gold_doc_ids": [
+      "ArXiv_2611.41900v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_9",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Gravitational-wave astronomy has achieved remarkable success in detecting compact binary coalescences",
+    "gold_doc_ids": [
+      "ArXiv_2611.41895v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_10",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'Hodge Spectral Concentration in Simplicial Complex Neural Networks' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied",
+    "gold_doc_ids": [
+      "ArXiv_2611.41894v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_11",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering",
+    "gold_doc_ids": [
+      "ArXiv_2611.41893v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_12",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'The Emergence of Action Spaces in Reinforcement Learning' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training",
+    "gold_doc_ids": [
+      "ArXiv_2611.41888v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_13",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'Quantum limits of adiabatic drift filtering' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "The transverse adiabatic drift filter takes a charged particle's transverse kinetic energy down an exponential magnetic profile --- keV to sub-eV within a meter --- while a crossed electrostatic field holds the trajectory straight; its published theory is classical",
+    "gold_doc_ids": [
+      "ArXiv_2611.41911v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_14",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM",
+    "gold_doc_ids": [
+      "ArXiv_2611.41874v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_15",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Latent diffusion models increasingly exploit semantic representations from vision foundation models to improve image generation",
+    "gold_doc_ids": [
+      "ArXiv_2611.41864v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_arxiv_16",
+    "category": "post_cutoff_retrieval",
+    "question": "According to the paper 'Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards' (2026-11-30), what is its core contribution or finding?",
+    "gold_answer": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance",
+    "gold_doc_ids": [
+      "ArXiv_2611.41862v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_multihop_1",
+    "category": "post_cutoff_multihop",
+    "question": "Compare the main focus of 'SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection' with 'RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement'. Provide findings from both papers with citations.",
+    "gold_answer": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass | Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and co",
+    "gold_doc_ids": [
+      "ArXiv_2611.41910v1",
+      "ArXiv_2611.41908v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_multihop_2",
+    "category": "post_cutoff_multihop",
+    "question": "Compare the main focus of 'DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors' with 'When and Why Muon Wins: A Complexity-Theoretic Separation from SGD'. Provide findings from both papers with citations.",
+    "gold_answer": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cy | Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (S",
+    "gold_doc_ids": [
+      "ArXiv_2611.41907v1",
+      "ArXiv_2611.41906v1"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q_multihop_3",
+    "category": "post_cutoff_multihop",
+    "question": "Compare the main focus of 'Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction' with 'LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control'. Provide findings from both papers with citations.",
+    "gold_answer": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure- | Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and",
+    "gold_doc_ids": [
+      "ArXiv_2611.41905v1",
+      "ArXiv_2611.41903v1"
+    ],
+    "answerable": true
+  }
+]
