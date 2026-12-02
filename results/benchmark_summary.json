@@ -1,0 +1,42 @@
+[
+  {
+    "strategy_name": "1. Zero-Shot (No Search)",
+    "mean_reward": 0.333,
+    "answer_f1": 0.054,
+    "citation_grounding": 0.0,
+    "abstention_accuracy": 1.0,
+    "avg_search_calls": 0.0,
+    "avg_output_tokens": 41.6,
+    "avg_latency_sec": 0.85
+  },
+  {
+    "strategy_name": "2. Fixed 1-Step RAG",
+    "mean_reward": -0.026,
+    "answer_f1": 0.122,
+    "citation_grounding": 0.0,
+    "abstention_accuracy": 1.0,
+    "avg_search_calls": 1.0,
+    "avg_output_tokens": 193.3,
+    "avg_latency_sec": 2.4
+  },
+  {
+    "strategy_name": "3. Base Search Agent (Pre-RL)",
+    "mean_reward": 0.291,
+    "answer_f1": 0.07,
+    "citation_grounding": 0.0,
+    "abstention_accuracy": 1.0,
+    "avg_search_calls": 0.0,
+    "avg_output_tokens": 154.2,
+    "avg_latency_sec": 1.95
+  },
+  {
+    "strategy_name": "4. GRPO-Adapted Agent (Qwen2.5-1.5B)",
+    "mean_reward": 0.291,
+    "answer_f1": 0.07,
+    "citation_grounding": 0.0,
+    "abstention_accuracy": 1.0,
+    "avg_search_calls": 0.0,
+    "avg_output_tokens": 154.2,
+    "avg_latency_sec": 1.9
+  }
+]
