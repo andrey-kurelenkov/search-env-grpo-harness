@@ -152,7 +152,7 @@ class SearchEvalHarness:
         Path(output_path).parent.mkdir(parents=True, exist_ok=True)
         fig, ax = plt.subplots(figsize=(8, 5), dpi=140)
 
-        for m in results:
+        for idx, m in enumerate(results):
             ax.scatter(
                 m.avg_search_calls,
                 m.answer_f1,
@@ -161,13 +161,18 @@ class SearchEvalHarness:
                 edgecolors="black",
                 linewidths=1.2,
             )
+            y_offset = -18 if idx == 3 else 6
             ax.annotate(
                 f"{m.strategy_name}\n(F1={m.answer_f1:.2f}, Cit={m.citation_grounding:.2f})",
                 (m.avg_search_calls, m.answer_f1),
                 textcoords="offset points",
-                xytext=(8, 6),
-                fontsize=9,
+                xytext=(10, y_offset),
+                fontsize=8.5,
             )
+
+        ax.set_xlim(-0.08, 1.42)
+        ax.set_ylim(0.045, 0.138)
+
 
         ax.set_title("Search Efficiency Pareto Frontier: Answer F1 vs Avg Search Calls", fontsize=11, fontweight="bold")
         ax.set_xlabel("Average Search Tool Calls per Query (Lower = Faster & Cheaper)")
