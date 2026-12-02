@@ -125,14 +125,15 @@ def main() -> None:
         gradient_accumulation_steps=4,
         learning_rate=2e-5,
         num_generations=args.num_generations,
-        max_prompt_length=512,
         max_completion_length=256,
         logging_steps=1,
         save_strategy="epoch",
-        bf16=torch.cuda.is_available() and torch.cuda.is_bf16_supported(),
-        fp16=torch.cuda.is_available() and not torch.cuda.is_bf16_supported(),
+        bf16=False,
+        fp16=torch.cuda.is_available(),
+        model_init_kwargs={"dtype": torch.float16} if torch.cuda.is_available() else None,
         report_to="none",
     )
+    
 
     tokenizer = AutoTokenizer.from_pretrained(args.model)
     if tokenizer.pad_token is None:
